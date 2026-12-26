@@ -15,7 +15,7 @@ import {
   "moonbitlang/core/test",
 } for "test"
 
-supported_targets = "native+js+wasm"
+supported_targets = "native+js+wasm+wasm-gc"
 
 options(
   "allow-experimental-packages": [ "moonbitlang/core/archive/zip" ],
